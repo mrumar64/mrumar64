@@ -3,7 +3,7 @@
 
 # 👋 Hi, I'm Mahmad Umar
 
-### 🛡️ Aspiring Ethical Hacker | Cybersecurity Enthusiast | Python Developer
+### 🛡️ Aspiring SOC Analyst | Cybersecurity Enthusiast | Python Developer
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=700&lines=Learning+Ethical+Hacking;Exploring+Cybersecurity+%26+Networking;Building+Python+Security+Tools;Practicing+in+Authorized+Labs" alt="Typing SVG" />
 
